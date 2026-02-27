@@ -12,10 +12,8 @@ const detectiveStory = require('./games/detectiveStory');
 
 
 function showMenu(){
-}
-
- // Loop infinito: o menu sempre volta
- while (true) {
+// Loop infinito: o menu sempre volta
+while (true) {
 
     // Verifica se o jogador perdeu todas as vidas
     if (gameState.getLives() <= 0) {
@@ -48,4 +46,9 @@ function showMenu(){
             console.log("Invalid option.");
     }
 }
-showMenu()
+}
+
+
+module.exports = showMenu
+ 
+
